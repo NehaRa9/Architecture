@@ -245,8 +245,19 @@ h1,h2{font-family:var(--df);font-weight:700;letter-spacing:-.01em;line-height:1.
 
 <header class="hdr"><div class="wrap">
   <a class="logo" href="#home" aria-label="M/s Planners and Valuers, home"><div class="lg" role="img" aria-label="Planners and Valuers - Architecture, Property Valuation, Advisory"></div></a>
-  <nav id="nav" aria-label="Main"><ul>
-    <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#clients">Clients</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+  ```html
+<nav id="nav" aria-label="Main">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="/demoAboutus.html">About</a></li>
+    <li><a href="index.html#services">Services</a></li>
+    <li><a href="index.html#process">Process</a></li>
+    <li><a href="index.html#clients">Clients</a></li>
+    <li><a href="index.html#faq">FAQ</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+```
   <a class="btn" href="#contact">Get a Valuation</a>
   <button class="burger" id="bg" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="ic" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></header>
